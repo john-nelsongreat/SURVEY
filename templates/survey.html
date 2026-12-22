@@ -2,15 +2,37 @@
 <html>
 <head>
     <title>Survey Platform</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
     <main class="container">
-        <h1>Survey Registration</h1>
+        <h1>Survey platform foundation running</h1>
+        <h2>Survey Registration</h2>
         <form method="POST" action="/submit">
-            <input name="fullname" placeholder="Full Name" required>
-            <input name="email" type="email" placeholder="Email" required>
-            <input name="phone" placeholder="Phone" required>
+            <section>
+                <h3>Personal Information</h3>
+                <input name="fullname" placeholder="Full Name" required>
+                <input name="email" type="email" placeholder="Email" required>
+                <input name="phone" placeholder="Phone" required>
+            </section>
+            <section>
+                <h3>Participation</h3>
+                <select name="participated_before">
+                    <option value="no">New learner</option>
+                    <option value="yes">Existing learner</option>
+                </select>
+            </section>
+            <section>
+                <h3>Learner Path</h3>
+                <select name="learner_type">
+                    <option value="new">New Learner</option>
+                    <option value="industrial">Industrial Training</option>
+                    <option value="scholarship">Scholarship</option>
+                </select>
+                <input name="interest_course" placeholder="Course of interest">
+                <input name="program" placeholder="Current program">
+                <input name="it_course" placeholder="Industrial training course">
+                <input name="scholarship_course" placeholder="Scholarship course">
+            </section>
             <button type="submit">Submit</button>
         </form>
     </main>
