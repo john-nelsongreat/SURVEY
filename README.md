@@ -33,3 +33,9 @@ Phase 1: Foundation rebuild
 - Authentication foundation
 - Survey workflow foundation
 
+## Rebuild documentation
+
+- [Four-stage rebuild plan](docs/REBUILD_PLAN.md) — implementation stages, tasks, acceptance criteria, and CI workflow.
+- [Rebuild context and functional specification](docs/REBUILD_CONTEXT.md) — recovered survey architecture, form fields, branching, UI, admin requirements, dashboard rules, exports, testing, and the audited repository baseline.
+
+Read these documents before continuing implementation. The repository's latest code and GitHub Actions results remain the source of truth for actual completion status.
